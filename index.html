@@ -245,7 +245,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 @keyframes rv{from{opacity:0;transform:translateY(44px)}}
 .js .rv{opacity:0;translate:0 36px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.8,.2,1),transform .25s ease,border-color .25s,box-shadow .25s}
 .js .rv.in{opacity:1;translate:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ln>span{animation:none}.js .rv{opacity:1;translate:none;transition:none}.knob,.wa::after{animation:none}.mq-track{animation-duration:90s}}
 </style>
 
 </head>
@@ -452,7 +451,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <script>
 (function(){
 var WA="5511999999999",DEF="Olá! Vi o site do Atelier Seda e quero agendar um horário.";
-var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches,fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+var reduce=false,fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
 function link(m){return"https://wa.me/"+WA+"?text="+encodeURIComponent(m)}
 $$("a[data-wa]").forEach(function(a){a.href=link(a.getAttribute("data-wa-msg")||DEF);a.target="_blank";a.rel="noopener"});
