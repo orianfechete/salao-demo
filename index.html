@@ -18,6 +18,7 @@
 :root{--wine:#2b0d1a;--wine-2:#3b1626;--pearl:#fbf4f0;--blush:#f1d5ce;--gold:#c8a165;--rose:#d9738a;--ink:#2b0d1a;--mute:#c9aeb0;--mute-d:#6e5459;--hair:#c8a165;
 --display:"Bodoni Moda","Didot",Georgia,serif;--body:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--wine);color:var(--pearl);font:400 17px/1.65 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p{margin:0}
@@ -244,7 +245,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 @keyframes rv{from{opacity:0;transform:translateY(44px)}}
 .js .rv{opacity:0;translate:0 36px;transition:opacity .7s ease,translate .7s cubic-bezier(.2,.8,.2,1),transform .25s ease,border-color .25s,box-shadow .25s}
 .js .rv.in{opacity:1;translate:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ln>span{animation:none}.js .rv{opacity:1;translate:none;transition:none}.knob,.wa::after{animation:none}.mq-track{animation-duration:90s}}
 </style>
 
 </head>
